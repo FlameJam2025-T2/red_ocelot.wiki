@@ -3,9 +3,9 @@
 **Diversifier**:
 
 * Shaders
-  * [x] @zeyus  (I have no experience with shaders, but it seems awesome) 
+  * ✅ @zeyus  (I have no experience with shaders, but it seems awesome) 
 * Immersive Sounds
-  * [x] @zeyus (I can make sounds and soundtrack, but we'll need to figure out division of labor)
+  * ✅ @zeyus (I can make sounds and soundtrack, but we'll need to figure out division of labor)
 * Branching Storyline
 
 
