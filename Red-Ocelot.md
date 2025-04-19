@@ -14,9 +14,9 @@ Just add a ✅ / ❌ if you have the skills/capability or want to learn-on-the-j
 
 | What | @Steveuschrist | @stuartrapop | @zeyus |
 | ---- | -------------- | ------------ | ------ | 
-| Code | - | - | ✅ 👍 |
+| Code | - | ✅ 👍  | ✅ 👍 |
 | Sound Design | - | - | ✅ 👍  |
-| Graphics/Sprites | - | - | ✅ 👎  |
+| Graphics/Sprites | - | ✅ 👍 | ✅ 👎  |
 | Story | - | - | ✅ 👎 | 
 
 Add whatever other development buckets you think are needed above ⬆️ .
