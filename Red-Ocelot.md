@@ -33,5 +33,6 @@ Add whatever other development buckets you think are needed above ⬆️ .
 - lunar landing game between Putin and Trump ? with some strange music ...
 - 1-player) race to get to the next universe inside a black hole; 2-player) race through universes (yes through black holes ;) ) - either could give a nice geometry and color based playground
 - gamify a fractal e.g. Mandelbrot series ? (The inner-space race)
+- create a maze/obstacle course with a spaceship the blows up if it touches an edge .... 
 
 # Add your own sections
