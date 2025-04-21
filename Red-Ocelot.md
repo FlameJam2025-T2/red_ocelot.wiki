@@ -1,5 +1,15 @@
 **Theme**: The Space Race
 
+MVP:
+
+- 2D multi-"room" maze -> starting with one level
+- Ship -> asteroids style triangle to start (sprites can come later)
+- Movement, rotate CW, CCW...thrust + break.
+- collision detection
+- life level enemies (random population) 
+- points from enemy destruction
+
+
 **Diversifier**:
 
 * Shaders
